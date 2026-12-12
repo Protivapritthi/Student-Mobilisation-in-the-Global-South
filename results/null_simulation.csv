@@ -1,0 +1,12 @@
+item 1,item 2,% cells under 5,false positive rate
+Q13,Q16,20,0.045
+Q13,Q14,45,0.056
+Q3,Q16,35,0.041
+Q3,Q15,20,0.049
+Q3,Q14,25,0.045
+Q4,aware,30,0.04
+Q10,Q27,36,0.04
+consequence,removed,0,0.052
+Q34,Q36,27,0.045
+Q32,Q36,7,0.044
+Q1,Q27,62,0.056

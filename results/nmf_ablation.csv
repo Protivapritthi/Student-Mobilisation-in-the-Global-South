@@ -1,0 +1,25 @@
+item,config,NPMI,diversity,NMI
+Q19,"Final (uni+bigram, stop words, min_df=3)",0.8868,1.0,0.1934
+Q19,Unigrams only,0.6402,1.0,0.1813
+Q19,No stop word removal,0.8165,1.0,0.214
+Q19,min_df = 1,0.8868,1.0,0.1939
+Q19,min_df = 5,0.8868,1.0,0.2189
+Q19,No IDF weighting,0.702,1.0,0.1973
+Q31,"Final (uni+bigram, stop words, min_df=3)",0.945,1.0,0.0637
+Q31,Unigrams only,0.4234,0.875,0.0637
+Q31,No stop word removal,1.0,1.0,0.1032
+Q31,min_df = 1,0.945,1.0,0.0584
+Q31,min_df = 5,0.945,1.0,0.0637
+Q31,No IDF weighting,0.945,1.0,0.0575
+Q37,"Final (uni+bigram, stop words, min_df=3)",0.9894,1.0,0.0397
+Q37,Unigrams only,0.5406,0.9,0.026
+Q37,No stop word removal,0.7282,1.0,0.0288
+Q37,min_df = 1,0.9894,1.0,0.0407
+Q37,min_df = 5,0.9894,1.0,0.041
+Q37,No IDF weighting,0.8452,1.0,0.021
+Q12,"Final (uni+bigram, stop words, min_df=3)",0.6896,1.0,0.5861
+Q12,Unigrams only,0.3236,0.975,0.5245
+Q12,No stop word removal,0.721,1.0,0.5861
+Q12,min_df = 1,0.6896,1.0,0.5861
+Q12,min_df = 5,0.678,1.0,0.5861
+Q12,No IDF weighting,0.6106,0.975,0.359
